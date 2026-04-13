@@ -1,0 +1,5 @@
+# read in the potential
+pair_style      geam/alloy10 6.00 8 4 5 3 12 1 6 1 2 8 2 12
+pair_coeff      * * geam.alloy10
+mass            1 95.95
+mass            2 50.9415
